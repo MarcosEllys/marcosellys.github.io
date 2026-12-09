@@ -1,41 +1,42 @@
 body {
   color: #2e2e2e;
   line-height: 1.5;
-  font-family: Helvetica, sans-serif
+  font-family: 'Montserrat', Helvetica, Arial, sans-serif;
 }
 
 h1,
 h2,
 h3 {
-  margin: 0
+  margin: 0;
 }
 
 a {
   color: inherit;
-  text-decoration: none
+  text-decoration: none;
 }
 
 ul {
   margin: 0;
   padding: 0;
-  list-style: none
+  list-style: none;
 }
 
+/* Landing page */
 html.landing,
 .landing body {
-  height: 100%
+  height: 100%;
 }
 
 .landing body {
   color: #fff;
-  background-color: #212121
+  background-color: #212121;
 }
 
 .landing main {
   min-height: 100%;
   display: flex;
   align-items: center;
-  justify-content: center
+  justify-content: center;
 }
 
 .landing section {
@@ -43,100 +44,89 @@ html.landing,
   width: 50%;
   display: flex;
   align-items: center;
-  padding: 3rem
+  padding: 3rem;
 }
 
 .landing h1 {
-  margin: .5em 0
+  margin: 0.5em 0;
 }
 
 .landing a:hover {
-  color: #f50057
+  color: #f50057;
 }
 
 .landing .badge {
   flex-direction: column;
   align-items: flex-end;
-  border-right: 1px solid #fff
+  border-right: 1px solid #fff;
 }
 
 .landing .badge img {
   flex-shrink: 0;
-  border-radius: 256px
+  border-radius: 256px;
 }
 
 .landing .badge .side-resume {
   font-size: 1.125em;
   font-weight: 700;
-  text-align: right
-}
-
-.landing .badge .badge a {
-  display: inline-block;
-  padding-left: .5rem
-}
-
-.landing .badge .badge a::before {
-  font-weight: 400
+  text-align: right;
 }
 
 .landing .badge .pages {
   font-size: 1.5em;
-  font-weight: 700
+  font-weight: 700;
 }
 
 .landing .profiles {
-  padding: 0 4rem
+  padding: 0 4rem;
 }
 
 .landing .profiles a {
   padding: 1rem;
-  font-size: 2rem
+  font-size: 2rem;
 }
 
-@media screen and (max-width:750px) {
+@media screen and (max-width: 750px) {
   .landing main {
-      flex-direction: column
+    flex-direction: column;
   }
+
   .landing section {
-      width: inherit
+    width: inherit;
   }
+
   .landing .badge {
-      flex-direction: column;
-      align-items: center;
-      border-right: none
+    flex-direction: column;
+    align-items: center;
+    border-right: none;
   }
+
   .landing .badge .side-resume {
-      text-align: center
+    text-align: center;
   }
 }
 
+/* Icons */
 @font-face {
-  font-family: montserrat;
-  src: url(/assets/fonts/social.woff) format('woff');
-  unicode-range: U+2709, U+1f4de, U+e900, U+e901, U+1f426, U+1f47d, U+1f511
+  font-family: 'Mono Social Icons Font';
+  src: url('/assets/fonts/social.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
 }
 
 .keybase:before {
-  content: "\1f511"
+  content: "\1f511";
 }
 
-.symbol, a.symbol:before {
-  font-family: 'Mono Social Icons Font';
-  -webkit-text-rendering: optimizeLegibility;
-  -moz-text-rendering: optimizeLegibility;
-  -ms-text-rendering: optimizeLegibility;
-  -o-text-rendering: optimizeLegibility;
+.symbol,
+a.symbol:before {
+  font-family: 'Mono Social Icons Font', sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  -moz-font-smoothing: antialiased;
-  -ms-font-smoothing: antialiased;
-  -o-font-smoothing: antialiased;
 }
 
-
 a.symbol:before {
-  content: attr(title);
+  content: attr(icon);
   margin-right: 0.3em;
   font-size: 130%;
 }
@@ -146,262 +136,199 @@ a.symbol:before {
 }
 
 .github:before {
-  content: "\e900"
+  content: "\e900";
 }
 
 .resume .github:before {
-  padding: 0 .375rem
+  padding: 0 0.375rem;
 }
 
 .phone:before {
   content: "\1f4de";
-  padding: 0 .375rem
+  padding: 0 0.375rem;
 }
 
 .email:before {
-  padding: 0 .375rem
+  padding: 0 0.375rem;
 }
 
+/* Screen-reader & keyword helper (hidden on screen and print) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Resume layout */
 .resume body {
-  padding: 0 5%
+  padding: 0 5%;
 }
 
 .resume h1 {
-  font-size: 2.5rem
+  font-size: 2.5rem;
 }
 
 .resume h2 {
   font-size: 1.4rem;
   font-weight: 500;
-  letter-spacing: .1875rem;
-  text-transform: uppercase
+  letter-spacing: 0.1875rem;
+  text-transform: uppercase;
+  margin-bottom: 1.6875rem;
+}
+
+.resume h2:after {
+  display: block;
+  margin-top: 0.5rem;
+  height: 0.25rem;
+  width: 2.375rem;
+  background-color: #000;
+  content: "";
 }
 
 .resume h3 {
   font-size: 1rem;
-  font-weight: 600
+  font-weight: 600;
+  display: inline-block;
 }
 
 .resume main {
-  font-size: .875rem
+  display: flex;
+  font-size: 0.875rem;
+}
+
+.resume main .primary {
+  padding-right: 2.375rem;
+  width: 100%;
 }
 
 .resume .dates {
-  font-size: .8125rem
+  font-size: 0.8125rem;
+  margin-bottom: 0.65625rem;
 }
 
 .resume header {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
   padding: 2.125rem 0;
-  border-bottom: 2px solid #d8d8d8
+  border-bottom: 2px solid #d8d8d8;
 }
 
 .resume .badge h1 {
   line-height: 1;
-  word-spacing: 100vw
+  word-spacing: 100vw;
 }
 
 .resume .badge div {
   margin-top: 1em;
-  font-size: 1.125rem
+  font-size: 1.125rem;
+}
+
+.resume .badge a {
+  display: block;
 }
 
 .resume .side-resume {
   flex-shrink: 0;
-  text-align: right
+  margin-left: auto;
+  text-align: right;
 }
 
 .resume .side-resume .switch {
   top: 10px;
 }
 
-label.switch input[type=checkbox] {
-  display:none
- }
- label.switch input[type=checkbox]:checked+span:before {
-  background-color:rgba(29,161,235,.5)
- }
- label.switch input[type=checkbox]:checked+span:after {
-  background-color:#1da1eb;
-  transform:translate(80%,-50%)
- }
- label.switch input[type=checkbox]+span {
-  position:relative;
-  cursor:pointer;
-  font-weight:500;
-  text-align:right;
-  margin:0;
-  padding:0 0 0 44px
- }
- label.switch input[type=checkbox]+span:after,
- label.switch input[type=checkbox]+span:before {
-  content:"";
-  cursor:pointer;
-  position:absolute;
-  margin:0;
-  outline:0;
-  top:50%;
-  transform:translateY(-50%);
-  transition:all .2s ease-out
- }
- label.switch input[type=checkbox]+span:before {
-  left:1px;
-  width:34px;
-  height:14px;
-  background-color:rgba(29,161,235,.5);
-  border-radius:8px
- }
- label.switch input[type=checkbox]+span:after {
-  left:0;
-  width:20px;
-  height:20px;
-  background-color:#1da1eb;
-  border-radius:50%;
-  box-shadow:0 3px 1px -2px rgba(0,0,0,.3),0 2px 2px 0 rgba(0,0,0,.098),0 1px 5px 0 rgba(0,0,0,.084)
- }
- label.switch input[type=checkbox]:checked+span label.switch input[type=checkbox]:after {
-  transform:translate(80%,-50%)
- }
-
-.resume .badge a {
-  display: block
+/* Language toggle switch */
+label.switch input[type="checkbox"] {
+  display: none;
 }
 
-.resume main {
-  display: flex
+label.switch input[type="checkbox"] + span {
+  position: relative;
+  cursor: pointer;
+  font-weight: 500;
+  text-align: right;
+  margin: 0;
+  padding: 0 0 0 44px;
 }
 
-.resume main .primary {
-  padding-right: 2.375rem;
-  width: 100%
+label.switch input[type="checkbox"] + span:before,
+label.switch input[type="checkbox"] + span:after {
+  content: "";
+  cursor: pointer;
+  position: absolute;
+  margin: 0;
+  outline: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.2s ease-out;
 }
 
+label.switch input[type="checkbox"] + span:before {
+  left: 1px;
+  width: 34px;
+  height: 14px;
+  background-color: rgba(29, 161, 235, 0.5);
+  border-radius: 8px;
+}
+
+label.switch input[type="checkbox"] + span:after {
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background-color: #1da1eb;
+  border-radius: 50%;
+  box-shadow:
+    0 3px 1px -2px rgba(0, 0, 0, 0.3),
+    0 2px 2px 0 rgba(0, 0, 0, 0.098),
+    0 1px 5px 0 rgba(0, 0, 0, 0.084);
+}
+
+label.switch input[type="checkbox"]:checked + span:before {
+  background-color: rgba(29, 161, 235, 0.35);
+}
+
+label.switch input[type="checkbox"]:checked + span:after {
+  background-color: #1da1eb;
+  transform: translate(80%, -50%);
+}
+
+/* Sections & lists */
 .resume section {
   padding: 2.375rem 0;
-  border-top: 1px solid #d8d8d8
+  border-top: 1px solid #d8d8d8;
 }
 
 .resume section:first-child {
-  border-top: none
+  border-top: none;
 }
 
-.resume h2 {
-  margin-bottom: 1.6875rem
+.resume section > ul > li {
+  margin: 0.5rem 0;
 }
 
-.resume section>ul>li {
-  margin: 0.5rem 0
-}
-
-.resume section>ul>li:last-child {
-  margin-bottom: 0
-}
-
-.resume section h2:after {
-  display: block;
-  margin-top: .5rem;
-  height: .25rem;
-  width: 2.375rem;
-  background-color: #000;
-  content: ""
-}
-
-.resume section h3 {
-  display: inline-block;
-}
-
-.resume section .dates {
-  margin-bottom: .65625rem
+.resume section > ul > li:last-child {
+  margin-bottom: 0;
 }
 
 .resume section .description {
-  color: #5d5d5d
+  color: #5d5d5d;
 }
 
 .resume .primary .description ul,
 .list {
-  margin: .375rem 0;
+  margin: 0.375rem 0;
   padding-left: 2rem;
-  list-style: initial
-}
-
-@media print {
-  .pagebreak { page-break-before: always; }
-
-  @page {
-      size: 210mm 297mm;
-      margin: .5in
-  }
-  .resume .badge h1 {
-    word-spacing: initial;
-  }
-  .resume .badge div {
-    margin-top: 0;
-  }
-  .resume body {
-      padding: 0
-  }
-  .resume header {
-      padding-bottom: 5px;
-  }
-  .resume {
-      font-size: 12px
-  }
-  .resume,
-  .resume .dates,
-  .resume section .description {
-      color: #000!important
-  }
-  .resume section {
-    padding: 1rem 0;
-  }
-  .resume h2 {
-    margin-bottom: 1rem
-  }
-  .resume section>ul>li {
-    margin: 1rem 0
-  }
-  .rb-container ul.rb {
-    margin: .1em 0;
-    padding: 0;
-    display: inline-block;
-  }
-  .no-print {
-    display:none;
-  }
-}
-
-@font-face {
-  font-family: 'Mono Social Icons Font';
-  src: url('MonoSocialIconsFont-1.10.eot');
-  src: url('MonoSocialIconsFont-1.10.eot?#iefix') format('embedded-opentype'),
-       url('/assets/fonts/social.woff') format('woff'),
-       url('MonoSocialIconsFont-1.10.svg#MonoSocialIconsFont') format('svg');
-  font-weight: normal;
-  font-style: normal;
-}
-
-.symbol, a.symbol:before {
-  font-family: 'Mono Social Icons Font';
-  -webkit-text-rendering: optimizeLegibility;
-  -moz-text-rendering: optimizeLegibility;
-  -ms-text-rendering: optimizeLegibility;
-  -o-text-rendering: optimizeLegibility;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-font-smoothing: antialiased;
-  -ms-font-smoothing: antialiased;
-  -o-font-smoothing: antialiased;
-}
-
-a.symbol:before {
-  content: attr(icon);
-  margin-right: 0.3em;
-  font-size: 130%;
+  list-style: initial;
 }
 
 /* Timeline */
-
 .rb-container {
   width: 100%;
   margin: auto;
@@ -411,53 +338,125 @@ a.symbol:before {
 
 .rb-container ul.rb {
   width: 100%;
-  margin: .4em 0;
+  margin: 0.4em 0;
   padding: 0;
-  display: inline-block;
+  display: block;
 }
 
 .rb-container ul.rb li {
   list-style: none;
-  margin: auto;
   margin-left: 2em;
-  border-left: 3px solid #f5f5f5;
-  padding: 0 0 0 30px;
+  border-left: 3px solid #d8d8d8;
+  padding: 0 0 1rem 30px;
   position: relative;
-}
-
-.rb-container ul.rb li:last-child {
-  border-left: 0;
 }
 
 .rb-container ul.rb li::before {
   position: absolute;
-  left: -18px;
-  top: -5px;
-  content: " ";
-  border: 8px solid rgba(255, 255, 255, 1);
-  border-radius: 500%;
-  background: #b2b2b2;
-  height: 20px;
-  width: 20px;
-  transition: all 500ms ease-in-out;
+  left: -13px;
+  top: 2px;
+  content: "";
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #888;
+  height: 14px;
+  width: 14px;
+  transition: all 0.2s ease-in-out;
 }
 
 ul.rb li .role {
   color: #000;
   position: relative;
   width: 100%;
-  font-size: .920rem;
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 
 ul.rb li .timestamp {
   color: #666666;
   position: relative;
   width: 100%;
-  font-size: 12px;
+  font-size: 0.75rem;
 }
+
 ul.rb li .item-description {
-  line-height: 1em;
+  line-height: 1.45;
+  margin-top: 0.25rem;
 }
+
 ul.rb li .item-description p {
-  margin: 5px;
+  margin: 0.25rem 0;
+}
+
+/* Print styles */
+@media print {
+  .sr-only {
+    display: none;
+  }
+
+  .pagebreak {
+    page-break-before: always;
+  }
+
+  @page {
+    size: 210mm 297mm;
+    margin: 0.45in;
+  }
+
+  .resume body {
+    padding: 0;
+  }
+
+  .resume header {
+    padding: 0.5rem 0 0.35rem;
+  }
+
+  .resume .badge h1 {
+    word-spacing: initial;
+  }
+
+  .resume .badge div {
+    margin-top: 0;
+  }
+
+  .resume,
+  .resume .dates,
+  .resume section .description {
+    color: #000 !important;
+  }
+
+  .resume section {
+    padding: 0.25rem 0;
+  }
+
+  .resume h2 {
+    margin-bottom: 0.15rem;
+  }
+
+  .resume h2:after {
+    margin-top: 0.2rem;
+    height: 0.15rem;
+  }
+
+  .resume .dates {
+    margin-bottom: 0.25rem;
+  }
+
+  .resume section > ul > li {
+    margin: 0.35rem 0;
+  }
+
+  .rb-container ul.rb {
+    margin: 0.1em 0;
+    padding: 0;
+    display: block;
+  }
+
+  .rb-container ul.rb li {
+    padding-bottom: 0.35rem;
+  }
+
+  .no-print {
+    display: none;
+  }
 }

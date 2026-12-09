@@ -1,4 +1,4 @@
-let lang = true;
+let isPortuguese = false;
 
 const configs = {
   language: [
@@ -18,14 +18,15 @@ const configs = {
     'Projetos'
   ],
   description: [
-    `Software Engineer, graduated in Systems Analysis and Development from Centro Universitário Vale do Salgado, having worked most of the time with Node.js and PostgreSQL in the Back-end and passed through several frameworks and libraries for building applications in the Front-end since Jquery, ExtJS, Backbone, AngularJS and Angular.
-     <br>
-      I currently work as a full stack in a multidisciplinary team using Java Spring Boot, Oracle and Angular technologies at the front. This combination of using a robust and reliable language with Spring that has consolidated itself as one of the best alternatives in the Java world with the new versions of Angular that allows me to use all the premises of Object Orientation together with reactive programming allows me to build robust, reactive and reliable applications .
+    `
+      Full Stack Software Engineer with a degree in Systems Analysis and Development from Centro Universitário Vale do Salgado (UniVS), backed by solid Back-end experience (Node.js and PostgreSQL) and extensive expertise across the evolution of Front-end development — from jQuery, ExtJS, Backbone, and AngularJS to modern Angular.
+      <br>
+      Working in cross-functional teams focused on Java (Spring Boot), Oracle, and Angular, I combine the maturity of the Java ecosystem with the reactive programming and Object-Oriented capabilities of modern Angular — supercharging my daily workflow with AI tools integrated across the development lifecycle, from technical refinement and code generation to test automation, to deliver scalable, efficient, and maintainable applications.
     `,
     `
-     Engenheiro de Software, graduado em Análise e Desenvolvimento de sistemas pelo Centro Universitário Vale do Salgado, tendo trabalhado a maior parte do tempo com Node.js e PostgreSQL no Back-end e passado por vários frameworks e bibliotecas para construção de aplicações no Front-end desde Jquery, ExtJS, Backbone, AngularJS e Angular.
-     <br>
-     Atualmente trabalho como full stack em um time multidisciplinar utilizando Java Spring Boot, tecnologias Oracle e Angular no front. Essa combinação de utilizar uma linguagem robusta e confiável com Spring que se consolidou uma das melhores alternativas no mundo Java com as novas versões do Angular que permite utilizar todas as premissas da Orientação a Objetos juntamente com programação reativa me possibilita construir aplicações robustas, reativas e confiaveis.
+      Engenheiro de Software Full Stack, graduado em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Vale do Salgado (UniVS), com sólida experiência em Back-end (Node.js e PostgreSQL) e ampla vivência na evolução do Front-end — passando por jQuery, ExtJS, Backbone e AngularJS até o Angular moderno.
+      <br>
+      Atuando em times multidisciplinares com foco em Java (Spring Boot), Oracle e Angular, uno a maturidade do ecossistema Java aos recursos de programação reativa e Orientação a Objetos das versões mais recentes do Angular — potencializando meu fluxo diário com ferramentas de IA integradas ao ciclo de desenvolvimento, desde o refinamento técnico e geração de código até a automação de testes, para entregar aplicações escaláveis, eficientes e fáceis de manter.
     `
   ],
   level: [
@@ -53,8 +54,8 @@ const configs = {
     'Desenvolvedor líder responsável pela stack de tecnologias e padrões de design.'
   ],
   descriptionBusinessOneRef2: [
-    'Worked as a php developer and all web technologies.',
-    'Trabalhou como desenvolvedor php e com as todas tecnologias da web.'
+    'Worked as a PHP developer and with web technologies.',
+    'Trabalhou como desenvolvedor PHP e com tecnologias web.'
   ],
   descriptionBusinessTwo: [
     'Brisanet is the 5th largest internet provider in Brazil.',
@@ -62,96 +63,95 @@ const configs = {
   ],
   descriptionBusinessTwoDescription1: [
     'Junior Software Developer',
-    'Desenvolvedor de Software Junior',
+    'Desenvolvedor de Software Junior'
   ],
   descriptionBusinessTwoDescription1Start: [
     'March 2015',
     'Março de 2015'
   ],
   descriptionBusinessTwoDescription1End: [
-    'february 2016',
+    'February 2016',
     'Fevereiro de 2016'
   ],
   descriptionBusinessTwoRef1_1: [
-    '- Working as a Front-end using the ExtJS framework I was responsible for developing OTT middleware applications for IPTV and online platform management, having as some of the features: Registration and management of channels, packages, covers, descriptions and programming guides.',
-    '- Trabalhando como Front-end utilizando o framework ExtJS fui responsável por desenvolver aplicações middleware OTT para IPTV e gerenciamento de plataforma online, tendo como algumas das funcionalidades: Cadastro e gerenciamento de canais, pacotes, capas, descrições e guias de programação.',
+    '- Working as a Front-end developer using the ExtJS framework, I was responsible for developing OTT middleware applications for IPTV and online platform management, including features such as registration and management of channels, packages, covers, descriptions, and programming guides.',
+    '- Trabalhando como Front-end utilizando o framework ExtJS, fui responsável por desenvolver aplicações middleware OTT para IPTV e gerenciamento de plataforma online, incluindo funcionalidades como cadastro e gerenciamento de canais, pacotes, capas, descrições e guias de programação.'
   ],
   descriptionBusinessTwoRef1_2: [
-    '- Responsible for performing functional testing, usability testing and integration testing.',
+    '- Responsible for performing functional testing, usability testing, and integration testing.',
     '- Responsável por realizar testes funcionais, testes de usabilidade e testes de integração.'
   ],
   descriptionBusinessTwoRef1_3: [
-    '- Responsible for implementing new features, improvements and bug fixes.',
-    '- Responsável por implementar novas funcionalidades, melhorias e correções de bug.',
+    '- Responsible for implementing new features, improvements, and bug fixes.',
+    '- Responsável por implementar novas funcionalidades, melhorias e correções de bugs.'
   ],
   descriptionBusinessTwoRef1_4: [
-    '- Responsible for training, training and developing platform administrators so that they could act with autonomy, flexibility and agility.',
-    '- Responsável por treinar, capacitar e desenvolver administradores da plataforma para que pudessem agir com autonomia, flexibilidade e agilidade.',
+    '- Responsible for training and enabling platform administrators to operate with autonomy, flexibility, and agility.',
+    '- Responsável por treinar e capacitar administradores da plataforma para que pudessem atuar com autonomia, flexibilidade e agilidade.'
   ],
   descriptionBusinessTwoDescription2: [
-    'Middle Front-end Developer',
-    'Desenvolvedor Front-end Pleno',
+    'Mid-Level Front-end Developer',
+    'Desenvolvedor Front-end Pleno'
   ],
   descriptionBusinessTwoDescription2Start: [
     'March 2016',
     'Março de 2016'
   ],
   descriptionBusinessTwoDescription2End: [
-    'february 2018',
+    'February 2018',
     'Fevereiro de 2018'
   ],
   descriptionBusinessTwoRef2_1: [
-    '- Front-end developer working on fixing, creation and improvement of new components and processes using AngularJS and ExtJS frameworks.',
-    '- Desenvolvedor Front-end atuando na correção, criação e melhoria de novos componentes e processos utilizando os frameworks AngularJS e ExtJS.',
+    '- Front-end developer working on fixing, creating, and improving components and processes using AngularJS and ExtJS.',
+    '- Desenvolvedor Front-end atuando na correção, criação e melhoria de novos componentes e processos utilizando AngularJS e ExtJS.'
   ],
   descriptionBusinessTwoRef2_2: [
     '- Responsible for structuring and implementing the authentication and authorization system.',
-    '- Responsável por estruturar e implementar o sistema de autenticação e autorização.',
+    '- Responsável por estruturar e implementar o sistema de autenticação e autorização.'
   ],
   descriptionBusinessTwoRef2_3: [
-    '- Responsible for implementing reports and dashboards with graphs, tables and lists using GeoJSON, D3.js, JsPDF.',
-    '- Responsável por implementar relatórios e dashboards com gráficos, tabelas e listas utilizando GeoJSON, D3.js, JsPDF.',
+    '- Responsible for implementing reports and dashboards with charts, tables, and lists using GeoJSON, D3.js, and jsPDF.',
+    '- Responsável por implementar relatórios e dashboards com gráficos, tabelas e listas utilizando GeoJSON, D3.js e jsPDF.'
   ],
   descriptionBusinessTwoRef2_4: [
-    '- Responsible for conducting code review.',
-    '- Responsável por realizar revisão de código.',
+    '- Responsible for conducting code reviews.',
+    '- Responsável por realizar revisão de código.'
   ],
   descriptionBusinessTwoDescription3: [
-    'Desenvolvedor Full Stack Back-End middle level',
-    'Desenvolvedor Full Stack Back-End middle level',
+    'Mid-Level Full Stack / Back-end Developer',
+    'Desenvolvedor Full Stack / Back-end Pleno'
   ],
   descriptionBusinessTwoDescription3Start: [
     'March 2018',
     'Março de 2018'
   ],
   descriptionBusinessTwoDescription3End: [
-    'february 2020',
+    'February 2020',
     'Fevereiro de 2020'
   ],
   descriptionBusinessTwoRef3_1: [
-    '- Mainly using Node, Typescript, Angular and Perl technologies, I worked on several projects adding new features and performing integrations.',
-    '- Utilizando principalmente as tecnologias Node, Typescript, Angular e Perl atuei em vários projetos adicionando novas funcionalidades e realizando integrações.',
+    '- Primarily using Node.js, TypeScript, Angular, and Perl, I worked across multiple projects adding features and building integrations.',
+    '- Utilizando principalmente Node.js, TypeScript, Angular e Perl, atuei em vários projetos adicionando funcionalidades e realizando integrações.'
   ],
   descriptionBusinessTwoRef3_2: [
-    '- Developer responsible for researching, testing, validating and implementing new technologies and tools.',
-    '- Desenvolvedor responsável por pesquisar, testar, validar e implementar novas tecnologias e ferramentas.',
+    '- Developer responsible for researching, testing, validating, and implementing new technologies and tools.',
+    '- Desenvolvedor responsável por pesquisar, testar, validar e implementar novas tecnologias e ferramentas.'
   ],
   descriptionBusinessTwoRef3_3: [
-    '- Working in multiple teams, he contributed to the CRM project that managed the entire lifecycle of customers, interactions via ticket and equipment management of the FTTH network.',
-    '- Atuando em multiplos times contribui para o projeto de CRM que gerenciava todo o ciclo de vida dos clientes, interações via chamado e gerenciamento de equipamentos da rede FTTH.',
+    '- Working across multiple teams, contributed to the CRM project managing the customer lifecycle, ticket interactions, and FTTH network equipment.',
+    '- Atuando em múltiplos times, contribuí para o projeto de CRM que gerenciava o ciclo de vida dos clientes, interações via chamados e equipamentos da rede FTTH.'
   ],
   descriptionBusinessTwoRef3_4: [
-    '- Developer in the monitoring project of the company\'s entire FTTH network, including monitoring the status of the UN (Optical Network Unit), PON and OLTs Slots.',
-    '- Desenvolvedor no projeto de monitoramento de toda a rede FTTH da empresa, incluindo o monitoramento do status das ONU (Optical Network Unit), PON e Slots das OLTs.',
+    '- Developer on the FTTH network monitoring project, tracking ONU (Optical Network Unit) status, PON, and OLT slots.',
+    '- Desenvolvedor no projeto de monitoramento da rede FTTH, acompanhando o status das ONUs (Optical Network Unit), PON e slots das OLTs.'
   ],
   descriptionBusinessTwoRef3_5: [
-    '- Technical leader of the CRM project working with stakeholders and everyone involved in the integration of new features and fixes.',
-    '- Líder técnico do projeto de CRM atuando com os stackeholders e todos os envolvidos na integração de novas funcionalidades e correções.',
+    '- Technical lead on the CRM project, collaborating with stakeholders and team members on feature delivery and bug fixes.',
+    '- Líder técnico do projeto de CRM, atuando com stakeholders e demais envolvidos na entrega de funcionalidades e correções.'
   ],
-
   descriptionBusinessTwoDescription4: [
-    'Expert systems developer',
-    'Desenvolvedor de sistemas especialista',
+    'Specialist Systems Developer',
+    'Desenvolvedor de Sistemas Especialista'
   ],
   descriptionBusinessTwoDescription4Start: [
     'March 2020',
@@ -162,24 +162,24 @@ const configs = {
     'Junho de 2021'
   ],
   descriptionBusinessTwoRef4_1: [
-    '- Acting as an expert developer I participated in several teams directing implementations and assisting in new integrations. ',
-    '- Atuando como desenvolvedor especialista participei de várias equipes direcionando implementações e auxiliando em novas integrações.',
+    '- Acting as a specialist developer across multiple teams to guide implementations and support new integrations.',
+    '- Atuando como desenvolvedor especialista em várias equipes, direcionando implementações e apoiando novas integrações.'
   ],
   descriptionBusinessTwoRef4_2: [
-    '- I worked on the implementation and integration of the company\'s private chat using Rocket.Chat.',
-    '- Atuei na implementação e integração do chat privado da empresa utilizando Rocket.Chat.',
+    '- Implemented and integrated the company internal chat using Rocket.Chat.',
+    '- Atuei na implementação e integração do chat interno da empresa utilizando Rocket.Chat.'
   ],
   descriptionBusinessTwoRef4_3: [
-    '- Using the Kanban methodology, I worked directly on the development of the SSO (Single sign-on) project, I helped all teams in the integration, unifying and centralizing the users session.',
-    '- Utilizando a metodologia Kanban atuei diretamente no desenvolvimento do projeto SSO (Single sign-on), auxiliei todos os times na integrção unificando e centralizando a sessão dos usuários.',
+    '- Using Kanban, worked directly on the SSO (Single Sign-On) project and helped teams unify and centralize user sessions.',
+    '- Utilizando Kanban, atuei diretamente no desenvolvimento do projeto SSO (Single Sign-On), auxiliando as equipes na integração para unificar e centralizar a sessão dos usuários.'
   ],
   descriptionBusinessTwoRef4_4: [
-    '- I was part of the team that coordinated and created the styles, components, services library and the authorization part, centralizing the entire knowledge base used by all teams.',
-    '- Participei da equipe que coordenou e criou a biblioteca de styles, components, services e a parte de autorização, centralizando toda a base de conhecimento utilizada por todas as equipes.',
+    '- Part of the team that built and maintained the shared styles, components, services, and authorization library used across teams.',
+    '- Integrei a equipe que criou e evoluiu a biblioteca compartilhada de estilos, componentes, serviços e autorização utilizada por todas as equipes.'
   ],
   descriptionBusinessTwoRef4_5: [
-    '- I was part of the team that designed, implemented and evolved the Dashboards system, a Server-Driven UI system for reports, cards and graphics.',
-    '- Fiz parte do time que projetou, implementou e evoluiu o sistema de Dashboards, um sistema Server-Driven UI de relatórios, cards e gráficos.',
+    '- Part of the team that designed, built, and evolved the Server-Driven UI Dashboards system for reports, cards, and charts.',
+    '- Fiz parte do time que projetou, implementou e evoluiu o sistema de Dashboards Server-Driven UI para relatórios, cards e gráficos.'
   ],
   roleThree: [
     'Software Engineer,',
@@ -194,57 +194,56 @@ const configs = {
     'Novembro de 2021'
   ],
   descriptionBusinessThree: [
-    'Business group focused on developing agility, productivity and innovation.',
-    'Grupo empresarial com foco em desenvolver a agilidade, produtividade e inovação.'
+    'Business group focused on agility, productivity, and innovation.',
+    'Grupo empresarial focado em agilidade, produtividade e inovação.'
   ],
   descriptionBusinessThreeRef1: [
-    'Member of the new technologies sector, working with complex and innovative projects.',
-    'Membro do setor de novas tecnologias, trabalhando com projetos complexos e inovadores.'
+    'Member of the new technologies unit working on complex and innovative projects.',
+    'Membro do setor de novas tecnologias, atuando em projetos complexos e inovadores.'
   ],
   descriptionBusinessThreeRef2: [
-    'works in a multidisciplinary team.',
-    'trabalha em um time multidisciplinar.'
+    'Works in a cross-functional team.',
+    'Atua em um time multidisciplinar.'
   ],
   descriptionBusinessThreeRef3: [
-    'Works as a full stack developer using Java and Typescript. ',
-    'Trabalha como desenvolvedor full stack utilizando Java e Typescript.'
+    'Works as a full stack developer using Java and TypeScript.',
+    'Atua como desenvolvedor full stack utilizando Java e TypeScript.'
   ],
-
   roleFour: [
-    'Specialist fullstack,',
-    'Especialista fullstack,'
+    'Full Stack Specialist,',
+    'Especialista Full Stack,'
   ],
   startDateFour: [
     'November 2021',
     'Novembro de 2021'
   ],
   endDateFour: [
-    'present',
-    'até o momento'
+    'December 2026',
+    'Dezembro de 2026'
   ],
   descriptionBusinessFour: [
-    'TOTVS is the largest technology company in Brazil',
-    'TOTVS é a maior empresa de tecnologia do Brasil'
+    'TOTVS is the largest technology company in Brazil.',
+    'A TOTVS é a maior empresa de tecnologia do Brasil.'
   ],
   descriptionBusinessFourRef1: [
     'Angular Specialist responsible for evolving multi-library architectures.',
-    'Especialista em Angular responsável por evoluir arquiteturas multi libs.'
+    'Especialista em Angular responsável por evoluir arquiteturas multi-libs.'
   ],
   descriptionBusinessFourRef2: [
-    'Works as a full stack developer using mainly Java, Typescript, Microservices, RabbitMQ and Postgres.',
-    'Trabalha como desenvolvedor full stack utilizando principalmente Java, Typescript, Microservices, RabbitMQ e Postgres.'
+    'Works as a full stack developer using mainly Java, TypeScript, Microservices, RabbitMQ, and PostgreSQL.',
+    'Atua como desenvolvedor full stack utilizando principalmente Java, TypeScript, Microservices, RabbitMQ e PostgreSQL.'
   ],
   descriptionBusinessFourRef3: [
-    'Works in the evolution of mobile applications with ionic.',
-    'Atua na evolução de aplicações mobile com ionic.'
+    'Works on evolving mobile applications with Ionic.',
+    'Atua na evolução de aplicações mobile com Ionic.'
   ],
   descriptionBusinessFourRef4: [
-    'Cooperates to maintain and improve manual, unit and integration processes and tests.',
-    'Coopera para manter e melhorar processos e testes manuais, unitários e de integração.'
+    'Collaborates to maintain and improve manual, unit, and integration tests and workflows.',
+    'Colabora para manter e melhorar processos e testes manuais, unitários e de integração.'
   ],
   descriptionBusinessFourRef5: [
-    'Member of the tech and front guild.',
-    'Membro da guild de tecnologia e de front.'
+    'Member of the technology and front-end guilds.',
+    'Membro das guilds de tecnologia e front-end.'
   ],
   talent: [
     'Hard Skills',
@@ -266,10 +265,6 @@ const configs = {
     'Tooling',
     'Ferramentas'
   ],
-  talentDescribeOne: [
-    'Accessibility (ARIA).',
-    'Acessibilidade (ARIA).'
-  ],
   talentDescribeTwo: [
     'Servers (Apache, Nginx).',
     'Servidores (Apache, Nginx).'
@@ -279,16 +274,16 @@ const configs = {
     'Bancos de Dados (Oracle 11g, Postgres, Redis, Firebase).'
   ],
   talentDescribeFive: [
-    'Tracking (GitHub, Bitbucket, Jira, Gitlab).',
-    'Rastreamento (GitHub, Bitbucket, Jira, Gitlab).'
+    'Tracking (GitHub, Bitbucket, Jira, GitLab).',
+    'Rastreamento (GitHub, Bitbucket, Jira, GitLab).'
   ],
   talentDescribeSix: [
-    'Editors (VSCode, IntelliJ, Sublime Text).',
-    'Editores (VSCode, IntelliJ, Sublime Text).'
+    'Editors (VS Code, IntelliJ, Sublime Text).',
+    'Editores (VS Code, IntelliJ, Sublime Text).'
   ],
   talentDescribeSeven: [
     'Database administration (pgAdmin 3 and 4, DBeaver, DataGrip).',
-    'Administração de banco de dados (pgAdmin 3 and 4, DBeaver, DataGrip).',
+    'Administração de banco de dados (pgAdmin 3 e 4, DBeaver, DataGrip).'
   ],
   formation: [
     'Education',
@@ -303,8 +298,8 @@ const configs = {
     'Graduado em 2014'
   ],
   skillsDescritption: [
-    'Specialist in computational tools and project methodologies in systems production. Use programming languages and methodologies in the construction of projects, paying attention to quality, usability, robustness, integrity and security.',
-    'Especialista em ferramentas computacionais e metodologias de projetos na produção de sistemas. Utilizando linguagens de programação e metodologias na construção de projetos, atento a qualidade, usabilidade, robustez, integridade e segurança.'
+    'Specialist in computational tools and project methodologies in systems production, applying programming languages and engineering practices with attention to quality, usability, robustness, integrity, and security.',
+    'Especialista em ferramentas computacionais e metodologias de projetos na produção de sistemas, aplicando linguagens de programação e práticas de engenharia com foco em qualidade, usabilidade, robustez, integridade e segurança.'
   ],
   courseOne: [
     'Remote Team Management, ',
@@ -315,20 +310,20 @@ const configs = {
     'Maio de 2021'
   ],
   courseOneDescription: [
-    'Course with the main objective is to present concepts, tools and techniques to effectively manage remote teams.',
-    'Curso com o objetivo principal é apresentar conceitos, ferramentas e técnicas para gerenciar, efetivamente, equipes remotas. '
+    'Course focused on concepts, tools, and techniques for effectively managing remote teams.',
+    'Curso focado em conceitos, ferramentas e técnicas para gerenciar equipes remotas de forma efetiva.'
   ],
   courseTwo: [
     'Scrum Fundamentals Certified, ',
     'Scrum Fundamentals Certified, '
   ],
   courseTwoDate: [
-    'Jun 2021',
+    'June 2021',
     'Junho de 2021'
   ],
   courseTwoDescription: [
-    'Scrum Fundamentals Certified course is tailored to help anyone interested to know more about Scrum; learn about key concepts in Scrum as defined in the SBOK® Guide; and to get a basic understanding of how Scrum framework works in delivering successful projects.',
-    'Scrum Fundamentals Certified course is tailored to help anyone interested to know more about Scrum; learn about key concepts in Scrum as defined in the SBOK® Guide; and to get a basic understanding of how Scrum framework works in delivering successful projects.'
+    'Covers core Scrum concepts from the SBOK® Guide and how the framework supports successful project delivery.',
+    'Aborda os conceitos centrais do Scrum segundo o guia SBOK® e como o framework apoia a entrega de projetos.'
   ],
   courseThree: [
     'DevOps & Agile Culture, ',
@@ -339,135 +334,98 @@ const configs = {
     'Julho de 2021'
   ],
   courseThreeDescription: [
-    'Scrum Fundamentals Certified course is tailored to help anyone interested to know more about Scrum; learn about key concepts in Scrum as defined in the SBOK® Guide; and to get a basic understanding of how Scrum framework works in delivering successful projects.',
-    'Scrum Fundamentals Certified course is tailored to help anyone interested to know more about Scrum; learn about key concepts in Scrum as defined in the SBOK® Guide; and to get a basic understanding of how Scrum framework works in delivering successful projects.'
+    'Covers DevOps practices, continuous delivery, and cultural alignment between development and operations teams.',
+    'Aborda práticas DevOps, entrega contínua e alinhamento cultural entre desenvolvimento e operações.'
   ],
   courseFour: [
-    'Angular: Testes automatizados com jasmine e karma, ',
-    'Angular: Testes automatizados com jasmine e karma, '
-  ],
-  courseFourDate: [
-    'November 2021',
-    'Novembro de 2021'
-  ],
-  courseFourDescription: [
-    'Test services and components, create custom pipelines and generate coverage metrics.',
-    'Teste serviços e componentes, crie pipelines customizadas e gere métricas de cobertura.'
-  ],
-  courseFive: [
-    'Angular: Avançando com testes automatizados, ',
-    'Angular: Avançando com testes automatizados, '
-  ],
-  courseFiveDate: [
-    'December 2021',
-    'Dezembro de 2021'
-  ],
-  courseFiveDescription: [
-    'Master the use of fakeAsync, use mock providers in component tests, advance in the use of Spies.',
-    'Domine o uso de fakeAsync, utilize mock providers em testes de componentes, avance no uso de Spies.'
-  ],
-  courseSix: [
-    'Unit Testing in Angular, ',
-    'Unit Testing in Angular, '
-  ],
-  courseSixDate: [
-    'February 2022',
-    'Fevereiro de 2022'
-  ],
-  courseSixDescription: [
-    'Automated tests are an important ingredient in a successful project. This course will teach you everything you need to know to unit test your Angular projects, including testing services, component templates, and dealing with asynchronous code.',
-    'Automated tests are an important ingredient in a successful project. This course will teach you everything you need to know to unit test your Angular projects, including testing services, component templates, and dealing with asynchronous code.'
-  ],
-  courseSeven: [
-    'Kubernetes: Pods, Services e ConfigMaps, ',
+    'Kubernetes: Pods, Services and ConfigMaps, ',
     'Kubernetes: Pods, Services e ConfigMaps, '
   ],
-  courseSevenDate: [
+  courseFourDate: [
     'April 2022',
     'Abril de 2022'
   ],
-  courseSevenDescription: [
-    'Learn about Kubernetes architecture, manage Pods with kubectl, configure environment settings using ConfigMaps.',
-    'Conheça arquitetura Kubernetes, gerencie Pods com o kubectl, defina configurações de ambiente utilizando ConfigMaps.'
+  courseFourDescription: [
+    'Covers Kubernetes architecture, managing Pods with kubectl, and configuring environments with ConfigMaps.',
+    'Aborda arquitetura Kubernetes, gerenciamento de Pods com kubectl e configuração de ambientes com ConfigMaps.'
   ],
-  courseEight: [
-    'Remote management, ',
-    'Gestão remota, '
+  courseFive: [
+    'Remote Management, ',
+    'Gestão Remota, '
   ],
-  courseEightDate: [
+  courseFiveDate: [
     'July 2022',
     'Julho de 2022'
   ],
-  courseEightDescription: [
-    'Learn the best practices and work tools for effective remote management and ensuring speed in the progress of all your teams projects.',
-    'Aprenda as melhores práticas e ferramentas de trabalho para fazer uma gestão remota eficaz e garantir velocidade no andamento de todos os projetos dos seus times.'
+  courseFiveDescription: [
+    'Best practices and tools for effective remote management and steady progress across team projects.',
+    'Boas práticas e ferramentas para gestão remota eficaz e avanço consistente nos projetos das equipes.'
   ],
-  courseNine: [
+  courseSix: [
     'Smart Productivity, ',
-    'Produtividade inteligente, '
+    'Produtividade Inteligente, '
   ],
-  courseNineDate: [
-    'February 2022',
+  courseSixDate: [
+    'February 2023',
     'Fevereiro de 2023'
   ],
-  courseNineDescription: [
-    'The Intelligent Productivity course presents a practical approach, bringing information that can be applied in everyday professional, academic and personal life.',
-    'O curso produtividade inteligente apresenta uma abordagem prática, trazendo informações que podem ser aplicadas no dia a dia profissional, acadêmico e pessoal.'
+  courseSixDescription: [
+    'Practical approaches to organization and productivity applicable to professional, academic, and daily routines.',
+    'Abordagem prática de organização e produtividade aplicável ao dia a dia profissional, acadêmico e pessoal.'
   ],
   postGraduateTitle: [
     'Software Engineering, ',
-    'Engenharia de software, '
+    'Engenharia de Software, '
   ],
   postGraduateDate: [
     'Postgraduate in March 2024',
     'Pós-graduado em março de 2024'
   ],
   postGraduateDescritption: [
-    'software engineering specialist.',
-    'especialista em engenharia de software.'
+    'Postgraduate specialization in Software Engineering.',
+    'Pós-graduação lato sensu em Engenharia de Software.'
   ],
   descriptionOpenSource: [
-    'With experience in open source projects and privates, i already contributes to community and private companies projects like Globo.com.',
-    'Com experiência em projetos open source e privados, eu já contribui para projetos da comunide e de empresas privadas como Globo.com.'
+    'Experienced with open source and private repositories, including contributions to community and company projects such as Globo.com.',
+    'Com experiência em projetos open source e privados, já contribuí para projetos da comunidade e de empresas como a Globo.com.'
   ],
   descriptionOpenSourceOne: [
-    'A newman html report template which contains request and response details (body plus http headers) in the report. (similar what you could get with the newman v2 -O out option).',
-    'Um modelo de relatório html newman que contém detalhes de request e responde (body, headers do http) no relatório. (semelhante ao que você poderia obter com a opção newman v2 -O out).'
+    'A Newman HTML report template containing request and response details (body and HTTP headers), similar to the legacy Newman v2 -O out output.',
+    'Modelo de relatório HTML para Newman com detalhes de request e response (body e headers HTTP), semelhante à saída da opção -O out do Newman v2.'
   ],
   descriptionOpenSourceOneRef1: [
-    'Simple interface.',
-    'Interface simples.',
-  ],
-  descriptionOpenSourceOneRef2: [
-    'Contains dashboard.',
-    'Contém dashboard.',
-  ],
-  descriptionOpenSourceOneRef3: [
-    'Contains filter search.',
-    'Contém pesquisa com filtros.',
+    'Simple interface featuring a dashboard and search filters.',
+    'Interface simples com dashboard e filtros de busca.'
   ]
-}
+};
 
-const createState = function(state) {
-  return new Proxy(state, {
-    set(target, property, value) {
-      target[property] = value;
-      return render();
+const render = function (viewState) {
+  Object.keys(configs).forEach(function (key) {
+    const el = document.querySelector('[data-binding="' + key + '"]');
+    if (el) {
+      el.innerHTML = viewState[key];
     }
   });
 };
 
-const state = createState({ configs });
+const state = new Proxy({}, {
+  set(target, property, value) {
+    target[property] = value;
+    render(target);
+    return true;
+  }
+});
 
-const loopKeys = function(nextFunc) { Object.keys(configs).forEach(nextFunc); };
-
-const render = function() {
-  loopKeys(function(key){ document.querySelector('[data-binding="'+key+'"]').innerHTML = state[key]; })
+const applyLang = function () {
+  const index = Number(isPortuguese);
+  Object.keys(configs).forEach(function (key) {
+    state[key] = configs[key][index];
+  });
 };
 
-const changeLang = function() {
-  lang = !lang;
-  loopKeys(function(key) { state[key] = configs[key][Number(lang)];});
+const changeLang = function () {
+  isPortuguese = !isPortuguese;
+  applyLang();
 };
 
-changeLang();
+applyLang();
