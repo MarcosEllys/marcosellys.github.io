@@ -373,6 +373,18 @@ const configs = {
     'Practical approaches to organization and productivity applicable to professional, academic, and daily routines.',
     'Abordagem prática de organização e produtividade aplicável ao dia a dia profissional, acadêmico e pessoal.'
   ],
+  courseSeven: [
+    'Security Champion - Specialist, ',
+    'Security Champion - Specialist, '
+  ],
+  courseSevenDate: [
+    'June 2026',
+    'Junho de 2026'
+  ],
+  courseSevenDescription: [
+    'TOTVS Security Champions Program Recognition – Completed training modules in Introduction to PCI-DSS, IAM Concepts, Security Architecture, and Vulnerability Management.',
+    'Reconhecimento do Programa Security Champions da TOTVS – Módulos de treinamento concluídos em Introdução ao PCI-DSS, Conceitos de IAM, Arquitetura de Segurança e Gestão de Vulnerabilidades.'
+  ],
   postGraduateTitle: [
     'Software Engineering, ',
     'Engenharia de Software, '
