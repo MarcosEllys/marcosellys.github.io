@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <title>Marcos Ellys</title>
   <meta name="description"
-    content="Full Stack Software Engineer with a degree in Systems Analysis and Development from UniVS and postgraduate specialization in Software Engineering, working with Java (Spring Boot), Oracle, PostgreSQL, Node.js, and modern Angular." />
+    content="Full Stack Software Engineer and Specialist with 12+ years of experience in application architecture, distributed systems, messaging, integrations, and AI-assisted development." />
   <meta http-equiv="Cache-Control" content="max-age=86400000" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700&display=swap" />
@@ -23,30 +23,17 @@
 </head>
 
 <body>
-  <span class="sr-only" aria-hidden="true">
-    Full Stack Software Engineer, Engenheiro de Software, Java, Spring Boot, Node.js, TypeScript, JavaScript, Angular,
-    AngularJS, jQuery, ExtJS, Backbone, Ionic, HTML5, CSS3, SCSS, LESS, Flexbox, CSS Grid, REST APIs, Microservices,
-    Event-Driven Architecture, RabbitMQ, Mensageria, Programação Reativa, RxJS, Orientação a Objetos, Clean Code, Design
-    Patterns, SOLID, Refinamento Técnico, Code Review, IA no Ciclo de Desenvolvimento, AI-Assisted Development, LLM,
-    Automação de Testes, Testes Unitários, Testes de Integração, Testes Funcionais, Testes de Usabilidade, JUnit, CI/CD,
-    DevOps, Cultura Ágil, Scrum, Kanban, Linux, Ubuntu, Debian, CentOS, Docker, Kubernetes, Pods, Services, ConfigMaps,
-    Apache, Nginx, Infraestrutura, Cloud, Observabilidade, Monitoramento, Alta Disponibilidade, Escalabilidade,
-    Performance, Otimização, Bancos de Dados, PostgreSQL, Oracle, Oracle 11g, Redis, Firebase, SQL, Modelagem de Dados,
-    Transações, Índices, Segurança da Informação, Autenticação, Autorização, SSO, Single Sign-On, RBAC, OWASP,
-    Criptografia, Open Source, Free Software, Times Multidisciplinares, Cross-Functional Teams
-  </span>
   <header>
     <div class="badge">
       <h1 itemprop="name"><a href="/">Marcos Ellys</a></h1>
       <div itemprop="jobTitle" data-binding="role"></div>
       <a class="email" href="mailto:marcos.ellys@gmail.com" itemprop="email">marcos.ellys@gmail.com</a>
       <a class="email" href="https://www.linkedin.com/in/marcosellys/"
-        itemprop="linkedin">https://www.linkedin.com/in/marcosellys/</a>
+        itemprop="sameAs">https://www.linkedin.com/in/marcosellys/</a>
     </div>
     <div class="no-print side-resume">
       <label class="switch">
-        <input type="checkbox" class="is-warning" onchange="changeLang()"
-          aria-label="Toggle language between English and Portuguese" />
+        <input type="checkbox" class="is-warning" onchange="changeLang()" aria-label="Switch language" />
         <span data-binding="language"></span>
       </label>
     </div>
@@ -57,12 +44,12 @@
   </header>
   <main>
     <div class="primary">
-      <section>
-        <h2 data-binding="me"></h2>
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading" data-binding="me"></h2>
         <div class="description" itemprop="description" data-binding="description"></div>
       </section>
-      <section>
-        <h2 data-binding="level"></h2>
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading" data-binding="level"></h2>
         <ul>
           <li itemprop="memberOf" itemscope itemtype="http://schema.org/OrganizationRole">
             <h3>
@@ -105,7 +92,7 @@
               </ul>
             </div>
           </li>
-          <li itemprop="memberOf" itemscope itemtype="http://schema.org/OrganizationRole">
+          <li class="print-page-break" itemprop="memberOf" itemscope itemtype="http://schema.org/OrganizationRole">
             <h3>
               <span itemprop="memberOf" itemscope itemtype="http://schema.org/Organization">
                 <span itemprop="name"><a itemprop="url" href="https://www.brisanet.com.br">Brisanet
@@ -125,9 +112,11 @@
                         data-binding="descriptionBusinessTwoDescription4End"></time>
                     </div>
                   </div>
-                  <div class="item-description">
-                    <p data-binding="descriptionBusinessTwoRef4_1"></p>
-                    <p data-binding="descriptionBusinessTwoRef4_2"></p>
+                  <div class="description item-description">
+                    <ul>
+                      <li data-binding="descriptionBusinessTwoRef4_1"></li>
+                      <li data-binding="descriptionBusinessTwoRef4_2"></li>
+                    </ul>
                   </div>
                 </li>
               </ul>
@@ -136,16 +125,18 @@
                   <div class="role" data-binding="descriptionBusinessTwoDescription3"></div>
                   <div class="timestamp">
                     <div class="dates">
-                      <time itemprop="startDate" datetime="2018-03"
+                      <time itemprop="startDate" datetime="2016-03"
                         data-binding="descriptionBusinessTwoDescription3Start"></time>
                       &mdash;
                       <time itemprop="endDate" datetime="2020-02"
                         data-binding="descriptionBusinessTwoDescription3End"></time>
                     </div>
                   </div>
-                  <div class="item-description">
-                    <p data-binding="descriptionBusinessTwoRef3_1"></p>
-                    <p data-binding="descriptionBusinessTwoRef3_2"></p>
+                  <div class="description item-description">
+                    <ul>
+                      <li data-binding="descriptionBusinessTwoRef3_1"></li>
+                      <li data-binding="descriptionBusinessTwoRef3_2"></li>
+                    </ul>
                   </div>
                 </li>
               </ul>
@@ -173,8 +164,8 @@
           </li>
         </ul>
       </section>
-      <section>
-        <h2 data-binding="talent"></h2>
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading" data-binding="talent"></h2>
         <ul>
           <li itemprop="knowsAbout">
             <h3>
@@ -218,8 +209,8 @@
           </li>
         </ul>
       </section>
-      <section>
-        <h2 data-binding="formation"></h2>
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading" data-binding="formation"></h2>
         <ul>
           <li itemprop="memberOf" itemscope itemtype="http://schema.org/OrganizationRole">
             <h3>
@@ -252,8 +243,8 @@
           </li>
         </ul>
       </section>
-      <section>
-        <h2 data-binding="courses"></h2>
+      <section aria-labelledby="training-heading">
+        <h2 id="training-heading" data-binding="courses"></h2>
         <ul>
           <li itemprop="memberOf" itemscope itemtype="http://schema.org/OrganizationRole">
             <h3>
@@ -288,7 +279,7 @@
               <a href="/assets/certificates/devops-agile-culture.png" title="certificate"><span class="roleName"
                   itemprop="roleName" data-binding="courseTwo"></span></a>
               <span itemprop="memberOf" itemscope itemtype="http://schema.org/EducationalOrganization">
-                <span itemprop="name"><a itemprop="url" href="https://www.fiap.com.br/">Alura</a></span>
+                <span itemprop="name"><a itemprop="url" href="https://www.alura.com.br/">Alura</a></span>
               </span>
             </h3>
             <div class="dates" data-binding="courseTwoDate"></div>
@@ -311,8 +302,8 @@
           </li>
         </ul>
       </section>
-      <section>
-        <h2 data-binding="projects"></h2>
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading" data-binding="projects"></h2>
         <div class="description" itemprop="description" data-binding="descriptionOpenSource"></div>
         <ul>
           <li>

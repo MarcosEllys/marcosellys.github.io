@@ -19,7 +19,7 @@ const configs = {
   ],
   description: [
     `
-      Full Stack Software Engineer and Specialist with over 12 years of experience in software development, application architecture, technical refinement, and system integrations in high-complexity environments. Holding a postgraduate degree in Software Engineering from PUC Minas, he works across multiple stacks—notably Java (Spring Boot), TypeScript/Angular, Node.js, and relational databases (PostgreSQL, Oracle)—as well as distributed systems built on messaging (RabbitMQ) and microservices. Integrates AI tools into the engineering workflow to accelerate technical refinement, code generation and refactoring, testing, and troubleshooting, while upholding technical rigor, scalability, and maintainability.
+      Full Stack Software Engineer and Specialist with over 12 years of experience in software development, application architecture, technical refinement, and system integrations in high-complexity environments. Holding a postgraduate degree in Software Engineering from PUC Minas, working across multiple stacks—notably Java (Spring Boot), TypeScript/Angular, Node.js, and relational databases (PostgreSQL, Oracle)—as well as distributed systems built on messaging (RabbitMQ) and microservices. Integrates AI tools into the engineering workflow to accelerate technical refinement, code generation and refactoring, testing, and troubleshooting, while upholding technical rigor, scalability, and maintainability.
     `,
     `
       Engenheiro de Software Full Stack e Especialista com mais de 12 anos de experiência em desenvolvimento, arquitetura de aplicações, refinamento técnico e integrações em ambientes de alta complexidade. Pós-graduado em Engenharia de Software pela PUC Minas, atua com múltiplas stacks — com destaque para Java (Spring Boot), TypeScript/Angular, Node.js e bancos relacionais (PostgreSQL, Oracle) — e sistemas distribuídos baseados em mensageria (RabbitMQ) e microsserviços. Integra ferramentas de IA ao fluxo de engenharia para acelerar refinamentos, geração e refatoração de código, testes e diagnósticos, mantendo rigor técnico, escalabilidade e manutenibilidade.
@@ -34,8 +34,8 @@ const configs = {
     'Engenheiro de Software,'
   ],
   roleOneOrg: [
-    'SUAC (Single Social Assistance System)',
-    'SUAC (Sistema Único de Assistência Social)'
+    'SUAS (Single Social Assistance System)',
+    'SUAS (Sistema Único de Assistência Social)'
   ],
   startDateOne: [
     'February 2014',
@@ -46,7 +46,7 @@ const configs = {
     'Dezembro de 2014'
   ],
   descriptionBusinessOneRef1: [
-    'Served as lead developer, defining the applications technology stack and design patterns.',
+    "Acted as lead developer, defining the application's technology stack and design patterns.",
     'Atuou como desenvolvedor líder, definindo a stack tecnológica e os padrões de projeto da aplicação.'
   ],
   descriptionBusinessOneRef2: [
@@ -54,24 +54,24 @@ const configs = {
     'Desenvolveu soluções web utilizando PHP e tecnologias front-end.'
   ],
   descriptionBusinessTwoDescription3: [
-    'Full Developer (Full Stack / Back-end / Front-end).',
-    'Desenvolvedor Pleno (Full Stack / Back-end / Front-end).'
+    'Full Developer (Full Stack / Back-end / Front-end)',
+    'Desenvolvedor Pleno (Full Stack / Back-end / Front-end)'
   ],
   descriptionBusinessTwoDescription3Start: [
     'March 2016',
-    'Março de 2018'
+    'Março de 2016'
   ],
   descriptionBusinessTwoDescription3End: [
     'February 2020',
     'Fevereiro de 2020'
   ],
   descriptionBusinessTwoRef3_1: [
-    '- Worked on Full Stack solutions and provided technical leadership for CRM and FTTH network monitoring systems, integrating services and evolving applications using Node.js, TypeScript, Angular, and data visualizations (D3.js, GeoJSON).',
-    '- Atuou em soluções Full Stack e liderança técnica no CRM e em sistemas de monitoramento de rede FTTH, integrando serviços e evoluindo aplicações com Node.js, TypeScript, Angular e visualizações de dados (D3.js, GeoJSON).'
+    'Worked on Full Stack solutions and provided technical leadership for CRM and FTTH network monitoring systems, integrating services and evolving applications using Node.js, TypeScript, Angular, and data visualizations (D3.js, GeoJSON).',
+    'Atuou em soluções Full Stack e liderança técnica no CRM e em sistemas de monitoramento de rede FTTH, integrando serviços e evoluindo aplicações com Node.js, TypeScript, Angular e visualizações de dados (D3.js, GeoJSON).'
   ],
   descriptionBusinessTwoRef3_2: [
-    '- Structured authentication and authorization flows, validated new technologies, and conducted code reviews to enhance the quality of deliverables.',
-    '- Estruturou fluxos de autenticação e autorização, validou novas tecnologias e conduziu revisões de código para elevar a qualidade das entregas.'
+    'Structured authentication and authorization flows, validated new technologies, and conducted code reviews to enhance the quality of deliverables.',
+    'Estruturou fluxos de autenticação e autorização, validou novas tecnologias e conduziu revisões de código para elevar a qualidade das entregas.'
   ],
   descriptionBusinessTwoDescription4: [
     'Specialist Systems Developer',
@@ -86,12 +86,12 @@ const configs = {
     'Junho de 2021'
   ],
   descriptionBusinessTwoRef4_1: [
-    '- Directed implementations and integrations across multiple teams, including centralized Single Sign-On (SSO), corporate chat (Rocket.Chat), and Server-Driven UI dashboards.',
-    '- Direcionou implementações e integrações em múltiplas equipes, incluindo SSO (Single Sign-On) centralizado, chat corporativo (Rocket.Chat) e Dashboards em Server-Driven UI.'
+    'Directed implementations and integrations across multiple teams, including centralized Single Sign-On (SSO), corporate chat (Rocket.Chat), and Server-Driven UI dashboards.',
+    'Direcionou implementações e integrações em múltiplas equipes, incluindo SSO (Single Sign-On) centralizado, chat corporativo (Rocket.Chat) e Dashboards em Server-Driven UI.'
   ],
   descriptionBusinessTwoRef4_2: [
-    '- Co-created and evolved the shared library of components, styles, services, and authorization, which was adopted across all teams.',
-    '- Co-criou e evoluiu a biblioteca compartilhada de componentes, estilos, serviços e autorização adotada transversalmente pelos times.'
+    'Co-created and evolved the shared library of components, styles, services, and authorization, which was adopted across all teams.',
+    'Co-criou e evoluiu a biblioteca compartilhada de componentes, estilos, serviços e autorização adotada transversalmente pelos times.'
   ],
   roleThree: [
     'Software Engineer,',
@@ -138,8 +138,8 @@ const configs = {
     'Conduziu a evolução de aplicações mobile com Ionic e fortaleceu a estratégia de qualidade por meio da ampliação de testes manuais, unitários e de integração.'
   ],
   descriptionBusinessFourRef4: [
-    'Contributed to process improvement and to the coverage of manual, unit, and integration tests.',
-    'Contribuiu para a melhoria de processos e cobertura de testes manuais, unitários e de integração.'
+    'Applied technical refinement and AI-assisted development tools across the software lifecycle to accelerate solution design, refactoring, and diagnostics.',
+    'Aplicou refinamento técnico e ferramentas de IA no ciclo de desenvolvimento para acelerar desenho de soluções, refatoração e diagnósticos.'
   ],
   descriptionBusinessFourRef5: [
     'Actively participated in technology and front-end guilds, fostering technical alignment, reviewing best practices, and facilitating knowledge sharing across teams.',
@@ -147,10 +147,10 @@ const configs = {
   ],
   talent: [
     'Hard Skills',
-    'Habilidades técnicas'
+    'Habilidades Técnicas'
   ],
   talent1: [
-    'Web Platform',
+    'Architecture, Messaging & AI',
     'Arquitetura, Mensageria e IA'
   ],
   talent1Description: [
@@ -158,7 +158,7 @@ const configs = {
     'Sistemas distribuídos, microsserviços, mensageria (RabbitMQ), integrações, SSO, Server-Driven UI, arquiteturas multi-libs, refinamento técnico, testes (unitários/integração) e uso de IA no ciclo de desenvolvimento.'
   ],
   talent2: [
-    'Backend',
+    'Back-end & Data',
     'Back-end e Dados'
   ],
   talent2Description: [
@@ -166,7 +166,7 @@ const configs = {
     'Java (Spring Boot, JUnit), Node.js (Express, Adonis, Hapi, Meteor), PostgreSQL, Oracle e Redis (vivência anterior com PHP/Laravel, Perl e Firebase).'
   ],
   talent3: [
-    'Front-end and Mobile',
+    'Front-end & Mobile',
     'Front-end e Mobile'
   ],
   talent3Description: [
@@ -174,11 +174,11 @@ const configs = {
     'TypeScript, JavaScript (ES6+), Angular, Ionic, HTML5, CSS3 (SCSS, LESS, Grid/Flexbox) e visualização de dados (D3.js, Highcharts, Chart.js, GeoJSON) (vivência anterior com AngularJS, ExtJS, Backbone e jQuery).'
   ],
   talent4: [
-    'Infrastructure and Tools',
+    'Infrastructure & Tools',
     'Infraestrutura e Ferramentas'
   ],
   talent4Description: [
-    'Docker, Kubernetes, Linux (Ubuntu, Debian, CentOS), Nginx, Apache, Git (GitHub, GitLab, Bitbucket), Jira, IntelliJ IDEA, VS Code and DBeaver/DataGrip.',
+    'Docker, Kubernetes, Linux (Ubuntu, Debian, CentOS), Nginx, Apache, Git (GitHub, GitLab, Bitbucket), Jira, IntelliJ IDEA, VS Code, and DBeaver/DataGrip.',
     'Docker, Kubernetes, Linux (Ubuntu, Debian, CentOS), Nginx, Apache, Git (GitHub, GitLab, Bitbucket), Jira, IntelliJ IDEA, VS Code e DBeaver/DataGrip.'
   ],
   formation: [
@@ -195,11 +195,11 @@ const configs = {
   ],
   skillsDescritption: [
     'Specialist in computational tools and project methodologies in systems production, applying programming languages and engineering practices with attention to quality, usability, robustness, integrity, and security.',
-    'Especialista em ferramentas computacionais e metodologias de projetos na produção de sistemas, aplicando linguagens de programação e práticas de engenharia com foco em qualidade, usabilidade, robustez, integridade e segurança.'
+    'Especialista em ferramentas computacionais e metodologias de projetos na produção de sistemas, aplicando linguagens de programação e práticas de engenharia com foco em qualidade, usabilidade, integridade e segurança.'
   ],
   courses: [
     'Certifications & Additional Training',
-    'Education'
+    'Certificações e Formações Complementares'
   ],
   courseOne: [
     'Scrum Fundamentals Certified, ',
@@ -294,6 +294,7 @@ const state = new Proxy({}, {
 
 const applyLang = function () {
   const index = Number(isPortuguese);
+  document.documentElement.lang = isPortuguese ? 'pt-BR' : 'en';
   Object.keys(configs).forEach(function (key) {
     state[key] = configs[key][index];
   });
