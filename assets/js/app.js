@@ -58,8 +58,8 @@ const configs = {
     'Desenvolvedor Pleno (Full Stack / Back-end / Front-end)'
   ],
   descriptionBusinessTwoDescription3Start: [
-    'March 2016',
-    'Março de 2016'
+    'March 2015',
+    'Março de 2015'
   ],
   descriptionBusinessTwoDescription3End: [
     'February 2020',
